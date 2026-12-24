@@ -1,0 +1,6 @@
+{
+  "name": "4K Wallpaper Hub",
+  "description": "Browse, preview on a lock screen, save favorites, and download curated high-resolution vertical wallpapers across nature, space, cars, and abstract art.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
